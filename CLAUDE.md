@@ -208,3 +208,10 @@ Wait for consent; never auto-create ADRs. Group related decisions (stacks, authe
 
 ## Code Standards
 See `.specify/memory/constitution.md` for code quality, testing, performance, security, and architecture principles.
+
+## Active Technologies
+- TypeScript 5.x, Node.js 20 LTS + Next.js 15 (App Router), `next/font/google` (Plus Jakarta (001-medical-billing-website)
+- N/A (static site; no local persistence; form data delivered by external (001-medical-billing-website)
+
+## Recent Changes
+- 001-medical-billing-website: Added TypeScript 5.x, Node.js 20 LTS + Next.js 15 (App Router), `next/font/google` (Plus Jakarta

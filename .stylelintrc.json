@@ -1,0 +1,9 @@
+{
+  "extends": ["stylelint-config-standard"],
+  "rules": {
+    "color-no-invalid-hex": true,
+    "custom-property-empty-line-before": "never",
+    "selector-class-pattern": null
+  },
+  "ignoreFiles": ["out/**", "node_modules/**", ".next/**"]
+}

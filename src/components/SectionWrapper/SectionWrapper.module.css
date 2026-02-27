@@ -1,0 +1,57 @@
+.section {
+  width: 100%;
+}
+
+/* Background variants */
+.white {
+  background-color: var(--color-surface);
+  color: var(--color-text-body);
+}
+
+.light {
+  background-color: var(--color-surface-alt);
+  color: var(--color-text-body);
+}
+
+.navy {
+  background-color: var(--color-primary);
+  color: #ffffff;
+}
+
+/* Padding variants */
+.padding-normal {
+  padding-top: var(--space-4xl);
+  padding-bottom: var(--space-4xl);
+  padding-left: var(--space-md);
+  padding-right: var(--space-md);
+}
+
+.padding-compact {
+  padding-top: var(--space-2xl);
+  padding-bottom: var(--space-2xl);
+  padding-left: var(--space-md);
+  padding-right: var(--space-md);
+}
+
+.padding-none {
+  padding: 0;
+}
+
+/* Inner container */
+.inner {
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+}
+
+.max-content {
+  max-width: var(--max-width-content);
+}
+
+.max-text {
+  max-width: 68ch;
+}
+
+.max-full {
+  max-width: 100%;
+}
