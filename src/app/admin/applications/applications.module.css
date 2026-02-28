@@ -1,0 +1,127 @@
+.header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-navy, #1b3a6b);
+  margin: 0;
+}
+
+.count {
+  font-size: 0.875rem;
+  color: #6b7280;
+  background: #e5e7eb;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+}
+
+.empty {
+  color: #6b7280;
+  font-size: 0.9375rem;
+}
+
+.tableWrapper {
+  overflow-x: auto;
+  border-radius: 10px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.07);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  font-size: 0.875rem;
+}
+
+.table th {
+  background: var(--color-navy, #1b3a6b);
+  color: #fff;
+  padding: 0.75rem 1rem;
+  text-align: left;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.table td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #f0f0f0;
+  vertical-align: top;
+  color: #374151;
+}
+
+.table tr:last-child td {
+  border-bottom: none;
+}
+
+.table tr:hover td {
+  background: #f9fafb;
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+.emailLink {
+  color: var(--color-teal, #0d7e8a);
+  text-decoration: none;
+}
+
+.emailLink:hover {
+  text-decoration: underline;
+}
+
+.cvLink {
+  display: inline-block;
+  padding: 0.25rem 0.625rem;
+  background: var(--color-teal, #0d7e8a);
+  color: #fff;
+  border-radius: 6px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.cvLink:hover {
+  background: var(--color-navy, #1b3a6b);
+}
+
+.noteCell {
+  max-width: 260px;
+  color: #6b7280;
+}
+
+/* Status badges */
+.badge {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.badge_new {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.badge_reviewed {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.badge_shortlisted {
+  background: #fef9c3;
+  color: #713f12;
+}
+
+.badge_rejected {
+  background: #fee2e2;
+  color: #991b1b;
+}

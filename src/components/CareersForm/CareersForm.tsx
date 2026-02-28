@@ -45,10 +45,8 @@ export default function CareersForm() {
     const form = e.currentTarget;
     const formData = new FormData(form);
 
-    const endpoint = process.env.NEXT_PUBLIC_GETFORM_ENDPOINT ?? '';
-
     try {
-      const res = await fetch(`https://getform.io/f/${endpoint}`, {
+      const res = await fetch('/api/careers', {
         method: 'POST',
         body: formData,
         // Do NOT set Content-Type — browser sets multipart/form-data boundary

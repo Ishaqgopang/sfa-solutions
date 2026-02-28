@@ -26,18 +26,17 @@ export default function ContactForm() {
 
     const form = e.currentTarget;
     const data = {
-      access_key: process.env.NEXT_PUBLIC_WEB3FORMS_KEY ?? '',
       name: (form.elements.namedItem('name') as HTMLInputElement).value,
       email: (form.elements.namedItem('email') as HTMLInputElement).value,
       phone: (form.elements.namedItem('phone') as HTMLInputElement).value,
       practiceName: (form.elements.namedItem('practiceName') as HTMLInputElement).value,
       specialty: (form.elements.namedItem('specialty') as HTMLSelectElement).value,
       message: (form.elements.namedItem('message') as HTMLTextAreaElement).value,
-      botcheck: (form.elements.namedItem('botcheck') as HTMLInputElement).value,
+      botcheck: (form.elements.namedItem('botcheck') as HTMLInputElement).checked,
     };
 
     try {
-      const res = await fetch('https://api.web3forms.com/submit', {
+      const res = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify(data),
